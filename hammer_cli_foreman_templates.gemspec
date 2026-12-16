@@ -22,5 +22,5 @@ Gem::Specification.new do |s|
 
   s.add_dependency 'hammer_cli_foreman', '>= 3.0.0', '< 6.0.0'
 
-  s.required_ruby_version = '>= 2.7', '< 4'
+  s.required_ruby_version = '>= 3.0', '< 4'
 end
