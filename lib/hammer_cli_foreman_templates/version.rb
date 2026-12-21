@@ -1,5 +1,5 @@
 module HammerCLIForemanTemplates
   def self.version
-    @version ||= Gem::Version.new '0.4.2'
+    @version ||= Gem::Version.new '1.0.0'
   end
 end
